@@ -1,0 +1,21 @@
+{
+  "name": "mock-stub-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.8.0",
+    "nock": "^14.0.17"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
